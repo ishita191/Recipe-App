@@ -55,7 +55,7 @@ export default function HomePage() {
       console.error('Failed to load recipes from backend:', e);
       setError(
         e?.response?.data?.message ||
-        'Could not load recipes from http://localhost:8080/api/recipes. Please verify your backend is running.'
+        'Could not load recipes. Please try Again.'
       );
     } finally {
       if (currentRequest === requestId.current) {

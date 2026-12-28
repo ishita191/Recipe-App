@@ -109,7 +109,7 @@ export const authService = {
 };
 
 /* =======================================================
-   RECIPE SERVICE (Connects to http://localhost:8080/api/recipe)
+   RECIPE SERVICE (Connects to deployed Spring Boot Backend)
    ======================================================= */
 export const recipeService = {
   // 1. Fetch all 24 recipes from your Spring Boot database
