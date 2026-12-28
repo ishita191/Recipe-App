@@ -19,7 +19,7 @@ public class AuthController {
         try {
             return ResponseEntity.ok(authService.login(request));
         } catch (Exception e) {
-            e.printStackTrace();
+           //  e.printStackTrace();
             System.err.println(" ACTUAL LOGIN ERROR: " + e.getMessage());
 
             return ResponseEntity.badRequest().body(new MessageResponse("Login error: " + e.getMessage()));
